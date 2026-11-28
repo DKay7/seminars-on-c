@@ -486,7 +486,7 @@ extern int fprintf (FILE *__restrict __stream,
 
 
 
-extern int printf (const char *__restrict __format, ...);
+int printf (const char *__format, ...);
 
 extern int sprintf (char *__restrict __s,
       const char *__restrict __format, ...) __attribute__ ((__nothrow__));

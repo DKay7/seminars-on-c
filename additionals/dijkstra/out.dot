@@ -1,0 +1,7 @@
+digraph {
+ a -> { b  c };
+ b -> { b };
+ c -> { c  b  d };
+ d -> { a  b  c  d };
+}
+

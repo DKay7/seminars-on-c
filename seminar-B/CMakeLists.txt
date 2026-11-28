@@ -1,8 +1,10 @@
 cmake_minimum_required(VERSION 3.16)
-project(seminar-11 C)
 
-add_library(list STATIC list.c list_algorithms.c)
-target_include_directories(list PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
+project(Seminar10 LANGUAGES C)
 
-add_executable(list_demo main.c)
-target_link_libraries(list_demo PRIVATE list)
+set(CMAKE_C_STANDARD 99)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_C_EXTENSIONS OFF)
+
+add_subdirectory(test-2-solutuions)
+add_subdirectory(binary-files)

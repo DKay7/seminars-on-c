@@ -1,4 +1,4 @@
 BasedOnStyle: LLVM
 IndentWidth: 4
-ColumnLimit: 90
+ColumnLimit: 100
 

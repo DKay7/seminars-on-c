@@ -1,7 +1,6 @@
 
 cmake_minimum_required(VERSION 3.11)
 
-project(seminar-9)
+project(seminar-8)
 
-add_subdirectory(hamlet-sort)
-add_subdirectory(flexible-array)
+add_subdirectory(dynamic-mem)

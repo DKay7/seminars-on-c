@@ -2,6 +2,7 @@
 
 #include <stdio.h>
 
+//int scanf(const char*, ...);
 int printf(const char *, ...);
 
 int main(void) {

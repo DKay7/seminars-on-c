@@ -11,7 +11,7 @@ void multiply_transposed(size_t rows, size_t inner, size_t cols,
                          double **b_transposed);
 
 int main(void) {
-  enum { Rows = 768, Inner = 768, Cols = 768 };
+  enum { Rows = 1768, Inner = 1768, Cols = 1768 };
   double **a = create_matrix(Rows, Inner);
   double **b = create_matrix(Inner, Cols);
   double **naive = create_matrix(Rows, Cols);

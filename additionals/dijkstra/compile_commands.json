@@ -1,0 +1,47 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/clang",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "build/main.o",
+      "src/main.c"
+    ],
+    "directory": "/home/danny/research/seminars-on-c/additionals/dijkstra",
+    "file": "/home/danny/research/seminars-on-c/additionals/dijkstra/src/main.c",
+    "output": "/home/danny/research/seminars-on-c/additionals/dijkstra/build/main.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/clang",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "build/graph.o",
+      "src/graph.c"
+    ],
+    "directory": "/home/danny/research/seminars-on-c/additionals/dijkstra",
+    "file": "/home/danny/research/seminars-on-c/additionals/dijkstra/src/graph.c",
+    "output": "/home/danny/research/seminars-on-c/additionals/dijkstra/build/graph.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/clang",
+      "-Wall",
+      "-Wextra",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "build/parse.o",
+      "src/parse.c"
+    ],
+    "directory": "/home/danny/research/seminars-on-c/additionals/dijkstra",
+    "file": "/home/danny/research/seminars-on-c/additionals/dijkstra/src/parse.c",
+    "output": "/home/danny/research/seminars-on-c/additionals/dijkstra/build/parse.o"
+  }
+]
