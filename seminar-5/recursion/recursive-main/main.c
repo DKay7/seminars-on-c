@@ -8,6 +8,5 @@ int main(int argc, const char **argv) {
 
   printf("%s\n", argv[argc - 1]);
 
-  main(argc - 1, argv);
-  return 0;
+  return main(argc - 1, argv);
 }

@@ -2,7 +2,7 @@
 #include <time.h>
 
 static const size_t REPETITIONS = 1000000;
-static const int NUM = 54;
+static const int NUM = 57;
 
 unsigned long long factorial_recursive(unsigned int n) {
   if (n <= 1) {

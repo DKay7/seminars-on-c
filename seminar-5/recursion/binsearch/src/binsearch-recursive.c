@@ -18,3 +18,4 @@ ssize_t binary_search(const int *array, size_t left, size_t right, int target) {
   else
     return binary_search(array, left, mid, target);
 }
+
