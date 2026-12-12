@@ -6,3 +6,5 @@ project(SEMINAR-5)
 
 add_subdirectory(beware-of-user)
 add_subdirectory(string-functions)
+add_subdirectory(string-benchmark)
+add_subdirectory(overflow)

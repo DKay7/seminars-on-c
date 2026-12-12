@@ -18,7 +18,7 @@ int main(void) {
 
   size_t src_len = my_strlen(src);
 
-  dest = (char *)calloc(src_len, sizeof(*dest));
+  dest = (char *)calloc(src_len + 1, sizeof(*dest));
   SOFT_ASSERT(dest != NULL, "calloc failure :(", EXIT_FAILURE);
 
   my_strcpy(dest, src);
