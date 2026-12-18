@@ -44,13 +44,9 @@ void longest_prefix_suffix(const char *pattern, int pattern_len, int *lps) {
 const char *strstr_knuth_morris_pratt(const char *str, const char *pattern) {
     int str_len = strlen(str);
     int pattern_len = strlen(pattern);
-    int lps[pattern_len + 1];
-    //int *lps = (int *)calloc(pattern_len + 1, sizeof(*lps));
+    int *lps = (int *)calloc(pattern_len + 1, sizeof(*lps));
 
     longest_prefix_suffix(pattern, pattern_len, lps);
-
-    // for (int idx = 1; idx < pattern_len + 1; ++idx)
-    //     printf("lps[%d] = %d\n", idx, lps[idx]);
 
     int pattern_idx = 0;
     const char *result = NULL;
@@ -70,6 +66,7 @@ const char *strstr_knuth_morris_pratt(const char *str, const char *pattern) {
         }
     }
 
-    //free(lps);
+    free(lps);
     return result;
 }
+
